@@ -1,7 +1,7 @@
 // Amer Karim Pressure and Fluids Calculator (no DOM, SI units)
 (function (root) {
   'use strict';
-  var G = 9.81;
+  var G = 9.8;
 
   function pos(v, name) {
     var n = Number(v);

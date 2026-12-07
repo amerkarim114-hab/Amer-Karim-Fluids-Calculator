@@ -79,7 +79,7 @@ function runPressure(){
       +'<tr><th>الضغط الإضافي ρgh</th><td class="num">'+n(o.gauge)+' Pa</td></tr>'
       +'<tr><th>الضغط المطلق</th><td class="num">'+n(o.absolute)+' Pa</td></tr>'
       +'<tr><th>بالضغط الجوي</th><td class="num">'+n(o.absolute/101325)+' atm</td></tr>'
-      +'</table><p class="hint">p = p0 + ρ g h، حيث g = 9.81 m/s².</p>';
+      +'</table><p class="hint">p = p0 + ρ g h، حيث g = 9.8 m/s².</p>';
   }catch(e){box.innerHTML='<p class="err">'+esc(e.message)+'</p>'}
 }
 function runBuoyancy(){

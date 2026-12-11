@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-fluids-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hydrostatic pressure, Archimedes, continuity and Bernoulli for Thanawiya physics, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
